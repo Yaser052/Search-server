@@ -1,0 +1,6 @@
+{
+  "name": "Global Stratum Hunter",
+  "description": "Worldwide SHA-256 cryptocurrency mining pool & Stratum server discovery, validation, network benchmarking, and Bitaxe Gamma 1370 ranking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
